@@ -358,6 +358,93 @@
         }
       ],
       "evidence": []
+    },
+    {
+      "id": "d27dc3ff-c139-468b-876a-7a56ea84c306",
+      "at": "2026-12-11T18:00:00.000Z",
+      "authorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "type": "revision",
+      "title": "Revisión actividad 3",
+      "description": "Una vez realizadas las tareas asignadas para esta actividad, se realiza una puesta en común de manera síncrona en una llamada de google meet con el objetivo de acabar de revisar los detalles y la coherencia de las propuestas de todos los miembros del equipo.",
+      "decisions": "Se realizan los ajustes de formato y estructura con el objetivo de cerrar la actividad 3.",
+      "results": "Se finaliza la actividad 3",
+      "contributions": [
+        {
+          "memberId": "934fca1e-5a89-4800-8436-b7a894c2950e",
+          "description": "Puesta en común de las tareas asignadas"
+        },
+        {
+          "memberId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+          "description": "Puesta en común de las tareas asignadas"
+        },
+        {
+          "memberId": "2de5fce2-c7f4-413d-a136-3d636851fed8",
+          "description": "Puesta en común de las tareas asignadas"
+        },
+        {
+          "memberId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+          "description": "Puesta en común de las tareas asignadas"
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "167445b8-6e69-4e7d-a743-721621180f73",
+      "at": "2026-12-14T17:20:00.000Z",
+      "authorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "type": "desarrollo",
+      "title": "Desarrollo actividad 4",
+      "description": "Para esta actividad se decide trabajar de forma asíncrona de manera que no sea necesario una llamada en google meet, de esta forma se busca agilizar la finalización de esta última actividad del reto.",
+      "decisions": "La distribución de las tareas queda de la siguiente manera:\n\nAdecuación a la necesidad planteada: Joan\nVentajas y limitaciones:  Kevin\nImpacto potencial en el entorno sanitario: Joan\nRiesgos asociados a una posible implementación: Regina\nDecisiones técnicas y trazabilidad: Víctor",
+      "results": "",
+      "contributions": [
+        {
+          "memberId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+          "description": "Participa del debate y la decisión indicada."
+        },
+        {
+          "memberId": "2de5fce2-c7f4-413d-a136-3d636851fed8",
+          "description": "Participa del debate y la decisión indicada."
+        },
+        {
+          "memberId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+          "description": "Participa del debate y la decisión indicada."
+        },
+        {
+          "memberId": "934fca1e-5a89-4800-8436-b7a894c2950e",
+          "description": "Participa del debate y la decisión indicada."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "056570d2-66ec-405d-9a51-fbedde89cc1f",
+      "at": "2026-12-16T17:22:00.000Z",
+      "authorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "type": "desarrollo",
+      "title": "Desarrollo y finalización google site",
+      "description": "El google site se finaliza de cada a la entrega de la actividad 4.",
+      "decisions": "Cada participante desarrolla una sección y sintetiza cada una de las actividades del reto",
+      "results": "El google sites queda finalizado.",
+      "contributions": [
+        {
+          "memberId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+          "description": "R2A3. Diseño conceptual de la solución digital, incluyendo los esquemas y diagramas elaborados."
+        },
+        {
+          "memberId": "2de5fce2-c7f4-413d-a136-3d636851fed8",
+          "description": "R2A4. Justificación y valoración de la propuesta."
+        },
+        {
+          "memberId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+          "description": "R2A1. Definición del problema y del contexto, incluyendo la documentación del método socrático."
+        },
+        {
+          "memberId": "934fca1e-5a89-4800-8436-b7a894c2950e",
+          "description": "R2A2. Análisis de soluciones digitales existentes."
+        }
+      ],
+      "evidence": []
     }
   ],
   "tasks": [
@@ -548,6 +635,20 @@
         "934fca1e-5a89-4800-8436-b7a894c2950e"
       ],
       "due": "2026-11-25",
+      "status": "completada",
+      "blockReason": ""
+    },
+    {
+      "id": "758ccd27-665e-465d-9890-34f43014081b",
+      "title": "Desarrollo actividad 3",
+      "description": "Cada miembro del equipo deberá desarrollar los puntos indicados:\n\nVíctor: Componentes de la solución y los actores implicados\n\nKevin: Interacción con otros sistemas sanitarios y apartado de Sustitución de equipos entre servicios. \n\nRegina: Componentes de la solución y los actores implicados (Apartado de sanitarios)\n\nJoan: Principales aspectos y riesgos relacionados con la seguridad, la privacidad y la ética",
+      "assigneeIds": [
+        "48288741-8af9-43ff-9184-326a9b6c4a6c",
+        "2de5fce2-c7f4-413d-a136-3d636851fed8",
+        "a297f20b-b158-4002-aa6f-cba7b1146537",
+        "934fca1e-5a89-4800-8436-b7a894c2950e"
+      ],
+      "due": "2026-12-09",
       "status": "pendiente",
       "blockReason": ""
     }
@@ -2281,6 +2382,238 @@
       "at": "2026-11-25T19:52:28.139Z",
       "actorId": "2de5fce2-c7f4-413d-a136-3d636851fed8",
       "actorName": "Joan Moreno Rey"
+    },
+    {
+      "action": "Cambio de estado de tarea",
+      "entity": "task",
+      "entityId": "ef990364-9afa-4b41-81ea-62ebe1632a4d",
+      "label": "Introducción a la actividad 3",
+      "changes": [
+        {
+          "field": "Estado",
+          "before": "Pendiente",
+          "after": "Completada"
+        }
+      ],
+      "id": "905a745b-e6ca-4e98-a7b6-e812dfc78b1b",
+      "at": "2026-12-16T17:07:13.602Z",
+      "actorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "actorName": "Víctor Collado Prieto"
+    },
+    {
+      "action": "Alta de tarea",
+      "entity": "task",
+      "entityId": "758ccd27-665e-465d-9890-34f43014081b",
+      "label": "Desarrollo actividad 3",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "",
+          "after": "Cada miembro del equipo deberá desarrollar los puntos indicados:\n\nVíctor: Componentes de la solución y los actores implicados\n\nKevin: Interacción con otros sistemas sanitarios y apartado de Sustitución de equipos entre servicios. \n\nRegina: Componentes de la solución y los actores implicados (Apartado de sanitarios)\n\nJoan: Principales aspectos y riesgos relacionados con la seguridad, la privacidad y la ética"
+        },
+        {
+          "field": "Título",
+          "before": "",
+          "after": "Desarrollo actividad 3"
+        },
+        {
+          "field": "Responsables",
+          "before": "",
+          "after": "Kevin Alejandro Cortes Henao, Joan Moreno Rey, Víctor Collado Prieto, Regina Chukwuma"
+        },
+        {
+          "field": "Fecha límite",
+          "before": "",
+          "after": "9 dic 2026"
+        },
+        {
+          "field": "Estado",
+          "before": "",
+          "after": "Pendiente"
+        }
+      ],
+      "id": "bf650e99-580f-4499-8df4-5f9816927741",
+      "at": "2026-12-16T17:16:43.528Z",
+      "actorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "actorName": "Víctor Collado Prieto"
+    },
+    {
+      "action": "Alta de entrada",
+      "entity": "entry",
+      "entityId": "d27dc3ff-c139-468b-876a-7a56ea84c306",
+      "label": "Revisión actividad 3",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "",
+          "after": "Una vez realizadas las tareas asignadas para esta actividad, se realiza una puesta en común de manera síncrona en una llamada de google meet con el objetivo de acabar de revisar los detalles y la coherencia de las propuestas de todos los miembros del equipo."
+        },
+        {
+          "field": "Fecha y hora",
+          "before": "",
+          "after": "11 dic 2026, 19:00"
+        },
+        {
+          "field": "Autoría",
+          "before": "",
+          "after": "Víctor Collado Prieto"
+        },
+        {
+          "field": "Actividad",
+          "before": "",
+          "after": "Revisión"
+        },
+        {
+          "field": "Título",
+          "before": "",
+          "after": "Revisión actividad 3"
+        },
+        {
+          "field": "Decisiones y justificación",
+          "before": "",
+          "after": "Se realizan los ajustes de formato y estructura con el objetivo de cerrar la actividad 3."
+        },
+        {
+          "field": "Resultados",
+          "before": "",
+          "after": "Se finaliza la actividad 3"
+        },
+        {
+          "field": "Participantes y aportaciones",
+          "before": "",
+          "after": "Regina Chukwuma: Puesta en común de las tareas asignadas\nVíctor Collado Prieto: Puesta en común de las tareas asignadas\nJoan Moreno Rey: Puesta en común de las tareas asignadas\nKevin Alejandro Cortes Henao: Puesta en común de las tareas asignadas"
+        }
+      ],
+      "id": "8ce44270-ebc0-42ff-8900-cb3aa6b9818c",
+      "at": "2026-12-16T17:19:34.441Z",
+      "actorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "actorName": "Víctor Collado Prieto"
+    },
+    {
+      "action": "Alta de entrada",
+      "entity": "entry",
+      "entityId": "167445b8-6e69-4e7d-a743-721621180f73",
+      "label": "Desarrollo actividad 4",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "",
+          "after": "Para esta actividad se decide trabajar de forma asíncrona de manera que no sea necesario una llamada en google meet, de esta forma se busca agilizar la finalización de esta última actividad del reto."
+        },
+        {
+          "field": "Fecha y hora",
+          "before": "",
+          "after": "14 dic 2026, 18:20"
+        },
+        {
+          "field": "Autoría",
+          "before": "",
+          "after": "Víctor Collado Prieto"
+        },
+        {
+          "field": "Actividad",
+          "before": "",
+          "after": "Desarrollo"
+        },
+        {
+          "field": "Título",
+          "before": "",
+          "after": "Desarrollo actividad 4"
+        },
+        {
+          "field": "Decisiones y justificación",
+          "before": "",
+          "after": "La distribución de las tareas queda de la siguiente manera:\n\nAdecuación a la necesidad planteada: Joan\nVentajas y limitaciones:  Kevin\nImpacto potencial en el entorno sanitario: Joan\nRiesgos asociados a una posible implementación: Regina\nDecisiones técnicas y trazabilidad: Víctor"
+        },
+        {
+          "field": "Resultados",
+          "before": "",
+          "after": ""
+        },
+        {
+          "field": "Participantes y aportaciones",
+          "before": "",
+          "after": "Víctor Collado Prieto: Participa del debate y la decisión indicada.\nJoan Moreno Rey: Participa del debate y la decisión indicada.\nKevin Alejandro Cortes Henao: Participa del debate y la decisión indicada.\nRegina Chukwuma: Participa del debate y la decisión indicada."
+        }
+      ],
+      "id": "7eae1169-7105-4482-929c-84b5abfb6900",
+      "at": "2026-12-16T17:22:54.655Z",
+      "actorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "actorName": "Víctor Collado Prieto"
+    },
+    {
+      "action": "Alta de entrada",
+      "entity": "entry",
+      "entityId": "056570d2-66ec-405d-9a51-fbedde89cc1f",
+      "label": "Desarrollo y finalización google site actividad 2",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "",
+          "after": "El google site se finaliza de cada a la entrega de la actividad 2."
+        },
+        {
+          "field": "Fecha y hora",
+          "before": "",
+          "after": "16 dic 2026, 18:22"
+        },
+        {
+          "field": "Autoría",
+          "before": "",
+          "after": "Víctor Collado Prieto"
+        },
+        {
+          "field": "Actividad",
+          "before": "",
+          "after": "Desarrollo"
+        },
+        {
+          "field": "Título",
+          "before": "",
+          "after": "Desarrollo y finalización google site actividad 2"
+        },
+        {
+          "field": "Decisiones y justificación",
+          "before": "",
+          "after": "Cada participante desarrolla una sección y sintetiza cada una de las actividades del reto"
+        },
+        {
+          "field": "Resultados",
+          "before": "",
+          "after": "El google sites queda finalizado."
+        },
+        {
+          "field": "Participantes y aportaciones",
+          "before": "",
+          "after": "Víctor Collado Prieto: R2A3. Diseño conceptual de la solución digital, incluyendo los esquemas y diagramas elaborados.\nJoan Moreno Rey: R2A4. Justificación y valoración de la propuesta.\nKevin Alejandro Cortes Henao: R2A1. Definición del problema y del contexto, incluyendo la documentación del método socrático.\nRegina Chukwuma: R2A2. Análisis de soluciones digitales existentes."
+        }
+      ],
+      "id": "93825023-5b58-4d0f-8c93-cc00cf20b474",
+      "at": "2026-12-16T17:24:40.447Z",
+      "actorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "actorName": "Víctor Collado Prieto"
+    },
+    {
+      "action": "Modificación de entrada",
+      "entity": "entry",
+      "entityId": "056570d2-66ec-405d-9a51-fbedde89cc1f",
+      "label": "Desarrollo y finalización google site",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "El google site se finaliza de cada a la entrega de la actividad 2.",
+          "after": "El google site se finaliza de cada a la entrega de la actividad 4."
+        },
+        {
+          "field": "Título",
+          "before": "Desarrollo y finalización google site actividad 2",
+          "after": "Desarrollo y finalización google site"
+        }
+      ],
+      "id": "7311df23-8462-405f-b412-4c41557f9678",
+      "at": "2026-12-16T17:25:07.997Z",
+      "actorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+      "actorName": "Víctor Collado Prieto"
     }
   ]
 }
