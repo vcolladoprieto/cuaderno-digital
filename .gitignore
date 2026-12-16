@@ -1,7 +1,0 @@
-# Copias de trabajo: GitHub Pages recibe únicamente el HTML cifrado.
-/node_modules/
-/dist/
-/.playwright-mcp/
-/.staticrypt.json
-.env
-.env.*
