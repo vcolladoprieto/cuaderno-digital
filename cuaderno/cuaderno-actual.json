@@ -423,7 +423,7 @@
       "authorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
       "type": "desarrollo",
       "title": "Desarrollo y finalización google site",
-      "description": "El google site se finaliza de cada a la entrega de la actividad 4.",
+      "description": "El google site se finaliza de cara a la entrega de la actividad 4.",
       "decisions": "Cada participante desarrolla una sección y sintetiza cada una de las actividades del reto",
       "results": "El google sites queda finalizado.",
       "contributions": [
@@ -442,6 +442,64 @@
         {
           "memberId": "934fca1e-5a89-4800-8436-b7a894c2950e",
           "description": "R2A2. Análisis de soluciones digitales existentes."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "d4c0c55c-2c18-4e03-940e-94db74db863c",
+      "at": "2026-12-17T16:41:00.000Z",
+      "authorId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+      "type": "reunion",
+      "title": "Inicio del Reto 3",
+      "description": "- Lectura conjunta del enunciado del reto.\n- Establecer puntos de partida para iniciar el desarrollo del trabajo.",
+      "decisions": "- Reparto entre los miembros de los puntos de la presentación, para trabajarlos en paralelo y llegar a la entrega del 21/12.",
+      "results": "",
+      "contributions": [
+        {
+          "memberId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+          "description": "Establecer punto de partida para el desarrollo del reto."
+        },
+        {
+          "memberId": "2de5fce2-c7f4-413d-a136-3d636851fed8",
+          "description": "Establecer punto de partida para el desarrollo del reto."
+        },
+        {
+          "memberId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+          "description": "Establecer punto de partida para el desarrollo del reto."
+        },
+        {
+          "memberId": "934fca1e-5a89-4800-8436-b7a894c2950e",
+          "description": "Establecer punto de partida para el desarrollo del reto."
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "id": "5c75f821-d4f6-4a53-b292-c63e987a1fd9",
+      "at": "2026-12-18T16:50:00.000Z",
+      "authorId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+      "type": "desarrollo",
+      "title": "Preparación del R3A1",
+      "description": "-A partir de los puntos acordados para la presentación, cada miembro desarrolló los que le correspondían.\n\n-Búsqueda y selección de la información necesaria para cada punto, a partir de lo elaborado en los retos anteriores.\n\n-Elaboración de un primer borrador de cada parte, que no es la versión final.",
+      "decisions": "-Trabajar cada punto por separado y reunir después los borradores, para avanzar en paralelo antes de la entrega del 21/12 .\n\n-Considerar el resultado como un primer borrador, que se revisará y unificará más adelante para asegurar la coherencia entre los materiales, uno de los aspectos que valora la actividad.",
+      "results": "Primer borrador de los puntos de la presentación, pendiente de revisión conjunta.",
+      "contributions": [
+        {
+          "memberId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+          "description": "Desarrollo y búsqueda de información."
+        },
+        {
+          "memberId": "2de5fce2-c7f4-413d-a136-3d636851fed8",
+          "description": "Desarrollo y búsqueda de información."
+        },
+        {
+          "memberId": "a297f20b-b158-4002-aa6f-cba7b1146537",
+          "description": "Desarrollo y búsqueda de información."
+        },
+        {
+          "memberId": "934fca1e-5a89-4800-8436-b7a894c2950e",
+          "description": "Desarrollo y búsqueda de información."
         }
       ],
       "evidence": []
@@ -2614,6 +2672,127 @@
       "at": "2026-12-16T17:25:07.997Z",
       "actorId": "a297f20b-b158-4002-aa6f-cba7b1146537",
       "actorName": "Víctor Collado Prieto"
+    },
+    {
+      "action": "Modificación de entrada",
+      "entity": "entry",
+      "entityId": "056570d2-66ec-405d-9a51-fbedde89cc1f",
+      "label": "Desarrollo y finalización google site",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "El google site se finaliza de cada a la entrega de la actividad 4.",
+          "after": "El google site se finaliza de cara a la entrega de la actividad 4."
+        }
+      ],
+      "id": "3525bfdb-a252-4166-a34c-fdc6895d9580",
+      "at": "2026-12-17T18:11:56.061Z",
+      "actorId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+      "actorName": "Kevin Alejandro Cortes Henao"
+    },
+    {
+      "action": "Alta de entrada",
+      "entity": "entry",
+      "entityId": "d4c0c55c-2c18-4e03-940e-94db74db863c",
+      "label": "Inicio del Reto 3",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "",
+          "after": "- Lectura conjunta del enunciado del reto.\n- Establecer puntos de partida para iniciar el desarrollo del trabajo."
+        },
+        {
+          "field": "Fecha y hora",
+          "before": "",
+          "after": "17 dic 2026, 17:41"
+        },
+        {
+          "field": "Autoría",
+          "before": "",
+          "after": "Kevin Alejandro Cortes Henao"
+        },
+        {
+          "field": "Actividad",
+          "before": "",
+          "after": "Reunión"
+        },
+        {
+          "field": "Título",
+          "before": "",
+          "after": "Inicio del Reto 3"
+        },
+        {
+          "field": "Decisiones y justificación",
+          "before": "",
+          "after": "- Reparto entre los miembros de los puntos de la presentación, para trabajarlos en paralelo y llegar a la entrega del 21/12."
+        },
+        {
+          "field": "Resultados",
+          "before": "",
+          "after": ""
+        },
+        {
+          "field": "Participantes y aportaciones",
+          "before": "",
+          "after": "Kevin Alejandro Cortes Henao: Establecer punto de partida para el desarrollo del reto.\nJoan Moreno Rey: Establecer punto de partida para el desarrollo del reto.\nVíctor Collado Prieto: Establecer punto de partida para el desarrollo del reto.\nRegina Chukwuma: Establecer punto de partida para el desarrollo del reto."
+        }
+      ],
+      "id": "a2ca8a39-1519-4830-9893-05eb4be8639e",
+      "at": "2026-12-18T16:49:49.762Z",
+      "actorId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+      "actorName": "Kevin Alejandro Cortes Henao"
+    },
+    {
+      "action": "Alta de entrada",
+      "entity": "entry",
+      "entityId": "5c75f821-d4f6-4a53-b292-c63e987a1fd9",
+      "label": "Preparación del R3A1",
+      "changes": [
+        {
+          "field": "Descripción",
+          "before": "",
+          "after": "-A partir de los puntos acordados para la presentación, cada miembro desarrolló los que le correspondían.\n\n-Búsqueda y selección de la información necesaria para cada punto, a partir de lo elaborado en los retos anteriores.\n\n-Elaboración de un primer borrador de cada parte, que no es la versión final."
+        },
+        {
+          "field": "Fecha y hora",
+          "before": "",
+          "after": "18 dic 2026, 17:50"
+        },
+        {
+          "field": "Autoría",
+          "before": "",
+          "after": "Kevin Alejandro Cortes Henao"
+        },
+        {
+          "field": "Actividad",
+          "before": "",
+          "after": "Desarrollo"
+        },
+        {
+          "field": "Título",
+          "before": "",
+          "after": "Preparación del R3A1"
+        },
+        {
+          "field": "Decisiones y justificación",
+          "before": "",
+          "after": "-Trabajar cada punto por separado y reunir después los borradores, para avanzar en paralelo antes de la entrega del 21/12 .\n\n-Considerar el resultado como un primer borrador, que se revisará y unificará más adelante para asegurar la coherencia entre los materiales, uno de los aspectos que valora la actividad."
+        },
+        {
+          "field": "Resultados",
+          "before": "",
+          "after": "Primer borrador de los puntos de la presentación, pendiente de revisión conjunta."
+        },
+        {
+          "field": "Participantes y aportaciones",
+          "before": "",
+          "after": "Kevin Alejandro Cortes Henao: Desarrollo y búsqueda de información.\nJoan Moreno Rey: Desarrollo y búsqueda de información.\nVíctor Collado Prieto: Desarrollo y búsqueda de información.\nRegina Chukwuma: Desarrollo y búsqueda de información."
+        }
+      ],
+      "id": "378dbe9f-5c77-473f-9aa1-f71c452b2825",
+      "at": "2026-12-18T16:55:07.493Z",
+      "actorId": "48288741-8af9-43ff-9184-326a9b6c4a6c",
+      "actorName": "Kevin Alejandro Cortes Henao"
     }
   ]
 }
